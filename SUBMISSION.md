@@ -1,10 +1,10 @@
 # SUBMISSION
 
 **Submission Header:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration  
-**Candidate Name:** [Your Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [https://github.com/<username>/yubi-challenge-illiquid-valuation]  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Candidate Name:** Yash Gupta  
+**Institution & Roll Identifier:** VIT Bhopal University | 23BCE11477  
+**GitHub Repository Link:** https://github.com/YG01110/yubi-challenge-illiquid-valuation  
+**Target Commit Hash:** See `git rev-parse HEAD` on `main`  
 
 ---
 
